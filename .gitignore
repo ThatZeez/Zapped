@@ -1,0 +1,14 @@
+# Internal research and reports
+.agents/reports/
+.agents/research/
+
+# Credentials
+.agents/figma_token
+
+# Graphify
+/graphify-out/
+.opencode/plugins/graphify.js
+
+# Python generated files
+__pycache__/
+*.py[cod]
